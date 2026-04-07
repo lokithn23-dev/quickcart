@@ -1,13 +1,7 @@
-<<<<<<< HEAD
 import { useState } from 'react';
 import Header from './components/Header';
 import ProductList from './components/ProductList';
 import CartSidebar from './components/CartSidebar';
-=======
-import React from 'react';
-import Header from './components/Header';
-import ProductList from './components/ProductList';
->>>>>>> 8dc45515305e82967a8709d2a82fd07c55c774c4
 import { products } from './data/products';
 import './styles/App.css';
 
@@ -58,7 +52,6 @@ function App() {
 
   return (
     <div className="app">
-<<<<<<< HEAD
       <Header 
         cartItemCount={getTotalItems()}
         onCartClick={toggleCart}
@@ -78,12 +71,6 @@ function App() {
         onUpdateQuantity={updateQuantity}
         onRemoveItem={removeFromCart}
       />
-=======
-      <Header />
-      <main className="main-content">
-        <ProductList products={products} />
-      </main>
->>>>>>> 8dc45515305e82967a8709d2a82fd07c55c774c4
     </div>
   );
 }

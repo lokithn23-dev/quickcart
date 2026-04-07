@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 import '../styles/Header.css';
 
 function Header({ cartItemCount, onCartClick }) {
@@ -20,17 +19,6 @@ function Header({ cartItemCount, onCartClick }) {
           </button>
 
         </div>
-=======
-import React from 'react';
-import '../styles/Header.css';
-
-function Header() {
-  return (
-    <header className="header">
-      <div className="header-container">
-        <h1 className="header-title">🛒 QuickCart</h1>
-        <p className="header-subtitle">Your one-stop shop for everything</p>
->>>>>>> 8dc45515305e82967a8709d2a82fd07c55c774c4
       </div>
     </header>
   );

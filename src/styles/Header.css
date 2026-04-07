@@ -1,0 +1,48 @@
+.header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Cart Button */
+.cart-icon-btn {
+  position: relative;
+  font-size: 28px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+/* Hover effect */
+.cart-icon-btn:hover {
+  transform: scale(1.1);
+}
+
+/* Click effect */
+.cart-icon-btn:active {
+  transform: scale(0.95);
+}
+
+/* Cart Badge */
+.cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -10px;
+
+  background: #ff4757;
+  color: white;
+
+  font-size: 12px;
+  font-weight: bold;
+
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
